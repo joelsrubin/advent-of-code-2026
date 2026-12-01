@@ -9,9 +9,7 @@ for (const line of lines) {
     count[line] ? count[line] += 1 : count[line] = 1
 }
 
-// convert object into an array and sort by count
-const arrEntires = Object.entries(count)
-const sorted = arrEntires.toSorted(([_val, num], [_val2, num2]) => num - num2)
+const sorted = Object.entries(count).toSorted(([_val, num], [_val2, num2]) => num - num2)
 
 const firstThreeVals = sorted.slice(0, 3).map(([s]) => {
     return Number(s)
@@ -20,3 +18,4 @@ const firstThreeVals = sorted.slice(0, 3).map(([s]) => {
 ), 1)
 
 
+console.log({ firstThreeVals })
